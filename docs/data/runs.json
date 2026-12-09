@@ -1,5 +1,51 @@
 [
  {
+  "time": "2026-12-09T01:05:38+00:00",
+  "mode": "nur_signale",
+  "log": [
+   {
+    "level": "info",
+    "msg": "Start – keine Alpaca-Schlüssel hinterlegt, berechne nur Signale"
+   },
+   {
+    "level": "info",
+    "msg": "Kurse bis 2026-12-07 geladen (Yahoo Finance)"
+   },
+   {
+    "level": "info",
+    "msg": "SPY   Kurs 721.14 | 200-Tage-Linie 732.61 | unter der Linie -> Cash"
+   },
+   {
+    "level": "info",
+    "msg": "QQQ   Kurs 644.16 | 200-Tage-Linie 684.52 | unter der Linie -> Cash"
+   },
+   {
+    "level": "info",
+    "msg": "IWM   Kurs 271.44 | 200-Tage-Linie 279.19 | unter der Linie -> Cash"
+   },
+   {
+    "level": "info",
+    "msg": "DIA   Kurs 504.42 | 200-Tage-Linie 505.49 | unter der Linie -> Cash"
+   },
+   {
+    "level": "info",
+    "msg": "XLK   Kurs 157.23 | 200-Tage-Linie 172.07 | unter der Linie -> Cash"
+   },
+   {
+    "level": "info",
+    "msg": "XLV   Kurs 185.34 | 200-Tage-Linie 161.44 | im Trend -> halten"
+   },
+   {
+    "level": "info",
+    "msg": "XLF   Kurs 56.25 | 200-Tage-Linie 53.97 | im Trend -> halten"
+   },
+   {
+    "level": "info",
+    "msg": "XLE   Kurs 62.49 | 200-Tage-Linie 59.67 | im Trend -> halten"
+   }
+  ]
+ },
+ {
   "time": "2026-12-08T03:54:21+00:00",
   "mode": "nur_signale",
   "log": [
