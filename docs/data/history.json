@@ -214,5 +214,11 @@
   "equity": null,
   "benchmark": 734.440002,
   "invested": 0.475
+ },
+ {
+  "date": "2026-12-24",
+  "equity": null,
+  "benchmark": 740.22998,
+  "invested": 0.475
  }
 ]
